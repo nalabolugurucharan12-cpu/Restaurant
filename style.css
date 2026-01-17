@@ -1,0 +1,85 @@
+*{
+    margin : 0;
+    padding : 0;
+    font-family : Arial, sans-serif;
+}
+header{
+    background-color : antiquewhite;
+    color : rgb(216, 24, 24);
+    text-align : center;
+    padding : 18px;
+}
+nav{
+    display : flex;
+    justify-content : space-around;
+    background-color : black;
+    color : white;
+    font-size : 20px;
+    margin : 0;
+    padding : 15px;
+
+}
+main{
+    background-image: url(restaurant.jpeg);
+    background-size: cover;
+    height: 78vh;
+    margin : 0;
+}
+.two_containers{
+    display : flex;
+    justify-content : space-around;
+    padding : 100px;
+
+}
+.container1{
+    background-image: url(food1.jpg);
+    background-size: cover;
+    height : 250px;
+    width : 250px;
+    border-radius: 30px;
+}
+.container2{
+    background-image:url(tracking.jpg);
+    background-size: cover;
+    text-align: center;
+    height : 250px;
+    width : 250px;
+    border-radius: 30px;
+}
+
+.food_section{
+    text-align : center;
+    font-size: 30px;
+    background-color: antiquewhite;
+}
+
+.order_form{
+    text-align: center;
+    display : flex;
+    justify-content : space-around;
+    flex-wrap : wrap;
+    
+.food{
+    margin : 50px;
+    text-align : center;
+
+}
+.food_img{
+    height : 300px;
+    width : 300px;
+}
+
+footer{
+    background-color : black;
+    color : white;
+    text-align : center;
+    padding : 15px;
+}
+
+#heading{
+    color : red;
+}
+
+
+
+
